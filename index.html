@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120c04">
+  <title>The Kiss · Gustav Klimt</title>
+  <style>
+    html, body { margin: 0; background: #120c04; }
+    body { min-height: 100svh; display: grid; place-items: center; }
+    canvas { display: block; width: min(100vw, 96.77svh); height: auto; cursor: pointer; }
+    canvas:focus-visible { outline: 1px solid #f9d478; outline-offset: -2px; }
+  </style>
+</head>
+<body>
+  <canvas width="720" height="744" tabindex="0" role="button"
+    aria-label="The Kiss by Gustav Klimt, animated in gold text. Press to replay."></canvas>
+  <script src="the_kiss.js"></script>
+  <script src="canvas.js"></script>
+</body>
+</html>
