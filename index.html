@@ -35,11 +35,11 @@
     }
     body::before {
       grid-row: 1;
-      background-image: url("lily-etching.svg#mobile-above");
+      background-image: url("lily-etching.svg?v=2#mobile-above");
     }
     body::after {
       grid-row: 3;
-      background-image: url("lily-etching.svg#mobile-below");
+      background-image: url("lily-etching.svg?v=2#mobile-below");
     }
     .credit { grid-area: 1 / 1; z-index: 1; align-self: end; margin-bottom: 16px; text-align: center; }
     .credit h1 { margin: 0; font-size: clamp(1.75rem, 8vw, 2.125rem); font-weight: 580; line-height: 1; letter-spacing: -.045em; }
@@ -68,8 +68,8 @@
     #replay:active { background: #37291e; }
     #replay:focus-visible { outline: 1px solid #f9d478; outline-offset: 2px; }
     @media (min-aspect-ratio: 53/100) and (max-width: 559px) {
-      body::before { background-image: url("lily-etching.svg#compact-above"); }
-      body::after { background-image: url("lily-etching.svg#compact-below"); }
+      body::before { background-image: url("lily-etching.svg?v=2#compact-above"); }
+      body::after { background-image: url("lily-etching.svg?v=2#compact-below"); }
     }
     @media (min-aspect-ratio: 4/3) and (min-width: 560px) {
       body { grid-template: 1fr / minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; }

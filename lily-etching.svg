@@ -122,36 +122,31 @@
       <path stroke-width="1.4" opacity=".64" d="M0-11h.1m5-3h.1m-15 7h.1m24-6h.1m8 6h.1m-16 13h.1m8 5h.1m-12 0h.1"/>
       <path stroke-width=".67" d="M-16-12h.1m3-6h.1m9 1h.1m3-3h.1m11 2h.1m9 4h.1m-2 4h.1m-3 12h.1m6 3h.1m-11 7h.1m-5 3h.1m-8-7h.1m-6-3h.1m-4-4h.1"/>
     </g>
-    <path id="engraved-back-shape" d="M0 4C-8-5-18-19-18-31c0-12 7-18 12-23 6-5 8-10 7-15
-      11 4 12 12 11 19-2 10 6 16 4 26C14-11 7-3 0 4Z"/>
-    <path id="engraved-front-shape" d="M0 3C-10-4-22-17-22-29c0-11 9-17 18-19 11-3 19-8 22-18
-      6 7 6 17-2 26-7 9-1 17-4 25C9-7 5-1 0 3Z"/>
-    <clipPath id="engraved-back-clip"><use href="#engraved-back-shape"/></clipPath>
-    <clipPath id="engraved-front-clip"><use href="#engraved-front-shape"/></clipPath>
     <g id="engraved-back-petal">
-      <use href="#engraved-back-shape" fill="#271b16" stroke="#614437" stroke-width="1.05"/>
-      <g clip-path="url(#engraved-back-clip)">
-        <use href="#engraved-back-shape" fill="url(#petal-grain)" stroke="none" opacity=".53"/>
-        <use href="#petal-stipple" transform="translate(-2 0) scale(1.06 1)" opacity=".78"/>
-        <path stroke="#805846" stroke-width=".67" d="M0 3C-8-14-9-34-3-46c4-8 10-13 6-20m-6 63c-7-9-12-19-13-26
-          M1-3c5-10 9-21 8-29"/>
-        <path stroke="#704c3d" stroke-width=".48" d="M-4-8c-4-4-6-7-9-13m7 8c-4-5-7-9-9-14m8 8c-4-5-7-11-8-17
-          m8 10c-4-7-5-12-4-17m6 9c-2-6-1-12 0-15m4 39c4-4 7-8 10-13m-12 6c6-6 9-10 11-16m-10 8c4-7 6-12 6-17
-          m-4 9c4-8 3-13 3-19m0 10c3-7 2-13 1-19"/>
-      </g>
+      <path fill="#271b16" stroke="#614437" stroke-width="1.05" d="M0 4C-8-5-18-19-18-31c0-12 7-18 12-23 6-5 8-10 7-15
+        11 4 12 12 11 19-2 10 6 16 4 26C14-11 7-3 0 4Z"/>
+      <path fill="#302019" stroke="none" d="M.6-1.2C-6-16-8-30-4-41c3-9 10-15 10-23 6 8 2 19 4 27 3 16-1 24-9.4 35.8Z"/>
+      <path stroke="#93644e" stroke-width=".67" d="M.2 1.3C-7-14-9-32-3-45c4-8 9-13 6-20m-7 61c-7-9-10-18-11-25M1-3c5-10 9-21 8-29"/>
+      <path stroke="#734d40" stroke-width=".46" d="M-4-9c-3-4-6-8-8-13m6 7c-3-4-6-8-8-14m7 8c-3-5-6-11-7-16
+        m7 10c-3-7-4-12-3-17m6 9c-2-6-1-11 1-15M1-10c4-4 7-8 11-14m-12 7c6-6 9-10 11-16
+        m-12 8c4-7 6-12 6-17m-3 8c3-8 2-13 3-19m0 9c3-7 3-13 2-18"/>
+      <path stroke="#9a6954" stroke-width=".71" opacity=".62" d="M-3-8h.1M-5-14h.1M2-13h.1M-7-19h.1M4-18h.1M-9-24h.1
+        M1-24h.1M7-25h.1M-12-29h.1M-5-29h.1M4-30h.1M-8-34h.1M9-34h.1M-10-40h.1M-3-39h.1M5-42h.1M0-49h.1M6-53h.1"/>
     </g>
     <g id="engraved-front-petal">
-      <use href="#engraved-front-shape" fill="#2e2019" stroke="#755041" stroke-width="1.12"/>
-      <g clip-path="url(#engraved-front-clip)">
-        <use href="#engraved-front-shape" fill="url(#petal-grain)" stroke="none" opacity=".44"/>
-        <use href="#petal-stipple" transform="translate(-4 -2) scale(1.18 1.02)"/>
-        <path stroke="#92644f" stroke-width=".79" d="M0 2c-6-10-13-26-10-37 3-12 18-11 25-22 2-3 3-6 3-8"/>
-        <path stroke="#865a4b" stroke-width=".55" d="M-5-3c-8-7-14-17-15-24m13 19c-7-8-11-14-12-24
-          m9 16c-5-8-7-15-6-22m6 15c-3-8-3-14 0-20m0 12c0-7 2-11 4-14m-2 10c2-6 6-9 10-11
-          M1-4c5-4 9-10 10-14M-1-9c7-6 10-13 11-20m-13 13c5-7 7-13 8-19m-10 13c3-7 5-12 9-17
-          m-7 10c5-6 9-10 14-14m-7 8c6-6 11-10 13-16m-5 7c3-4 5-8 6-13"/>
-        <path stroke="#b17b61" stroke-width=".46" opacity=".53" d="M-20-27c-1-9 5-15 11-17m18 12c1-3 3-7 5-10m-9 30c2-3 4-7 5-11"/>
-      </g>
+      <path fill="#2c1e18" stroke="#745044" stroke-width="1.12" d="M0 3C-10-4-22-17-22-29c0-11 9-17 18-19 11-3 19-8 22-18
+        6 7 6 17-2 26-7 9-1 17-4 25C9-7 5-1 0 3Z"/>
+      <path fill="#37241b" stroke="none" d="M-.2.8c-6-11-13-25-9-36 3-9 17-13 24-21 1-2 3-5 3.6-7.8
+        2.7 8.9-.6 16.1-5.8 22.5-6.8 8.1-5 15-5.9 22.1C5-11 2-3-.2.8Z"/>
+      <path stroke="#986750" stroke-width=".79" d="M0 1c-6-10-13-25-10-36 3-12 18-11 25-22 2-3 3-6 3-7"/>
+      <path stroke="#84594a" stroke-width=".55" d="M-5-3c-7-7-12-15-14-23m12 18c-7-8-10-14-11-23
+        m8 15c-5-8-6-14-5-20m5 13c-2-7-2-13 1-18m-1 10c1-6 3-10 5-13m-3 9c2-5 6-9 10-11
+        M1-4c5-4 9-10 10-14M-1-9c7-6 10-13 11-20m-13 13c5-7 7-13 8-19m-10 13c3-7 5-12 9-17
+        m-7 10c5-6 9-10 14-14m-7 8c6-6 10-10 12-16m-4 7c3-4 5-8 6-13"/>
+      <path stroke="#b17b61" stroke-width=".48" opacity=".60" d="M-20-28c0-7 4-13 10-16m19 12c1-3 3-7 5-10m-9 30c2-3 4-7 5-11"/>
+      <path stroke="#9d6a57" stroke-width=".77" opacity=".68" d="M-2-8h.1M-6-11h.1M3-11h.1M-8-16h.1M-2-17h.1M7-19h.1
+        M-13-20h.1M-9-23h.1M-4-25h.1M3-24h.1M-16-27h.1M-12-31h.1M-7-32h.1M-2-33h.1M6-31h.1M9-36h.1M-16-35h.1
+        M-11-40h.1M-4-42h.1M-1-39h.1M4-43h.1M6-47h.1M12-48h.1M10-52h.1M15-54h.1M16-58h.1"/>
     </g>
     <g id="engraved-lily">
       <use href="#engraved-back-petal" transform="rotate(55) scale(.88 .86)"/>
@@ -175,9 +170,6 @@
       </g>
       <use href="#engraved-pollen" opacity=".72"/>
     </g>
-    <path id="engraved-tulip-cup" d="M0 4C-12 0-19-18-16-32c1-8 7-16 11-18
-      C8-48 17-36 18-24c2 14-6 25-18 28Z"/>
-    <clipPath id="engraved-tulip-clip"><use href="#engraved-tulip-cup"/></clipPath>
     <g id="engraved-tulip">
       <g stroke="#6b5840">
         <path stroke-width="1.08" d="M-2 2c-6 28-11 52-6 83m8-83C-2 35-8 63-6 86"/>
@@ -187,14 +179,14 @@
       <path fill="#281c16" stroke="#694734" d="M-3 0c-13-10-19-35-11-50 8 2 13 7 19 14 5-7 11-11 18-13 3 16-8 36-23 49Z"/>
       <path fill="#301f19" stroke="#79513e" stroke-width="1.08" d="M0 3C-16 3-33-19-29-42c14 0 24 7 30 20 7-12 17-19 29-20-2 24-15 42-30 45Z"/>
       <path stroke="#8c6047" stroke-width=".70" d="M-6-1c-12-6-18-21-20-37m16 34c-9-8-14-19-15-28m29 32c12-8 21-23 23-38m-17 34c8-7 13-17 16-30"/>
-      <use href="#engraved-tulip-cup" fill="#33231b" stroke="#825842" stroke-width="1.16"/>
-      <g clip-path="url(#engraved-tulip-clip)">
-        <use href="#engraved-tulip-cup" fill="url(#petal-grain)" stroke="none" opacity=".51"/>
-        <path stroke="#9e6b51" stroke-width=".72" d="M0 3c-7-13-6-28-5-50m6 48C8-12 7-25 2-42m2 43c9-9 13-24 8-34"/>
-        <path stroke="#7b513f" stroke-width=".55" d="M-8-2c-6-9-9-19-9-26m11 23c-5-7-8-17-9-28m10 22c-5-10-7-18-7-29m9 23c-2-10-4-17-4-27
-          M7-1c4-4 9-12 9-20m-6 13c4-5 6-13 6-19m-6 11c2-6 4-11 3-17m-6 7c2-6 0-11-2-16"/>
-        <use href="#engraved-pollen" transform="translate(0 -19) scale(.59 .83)" opacity=".62"/>
-      </g>
+      <path fill="#33231b" stroke="#825842" stroke-width="1.16" d="M0 4C-12 0-19-18-16-32c1-8 7-16 11-18
+        C8-48 17-36 18-24c2 14-6 25-18 28Z"/>
+      <path fill="#402a1e" stroke="none" d="M-.2 1.4c-6.4-10.8-7-29.5-4.9-48.8 9.1 5.9 12.8 15.5 14 25.7C10-12 6.6-4.3-.2 1.4Z"/>
+      <path stroke="#9e6b51" stroke-width=".72" d="M0 2c-7-13-6-28-5-49m6 47C8-12 7-25 2-42m2 42c9-9 13-23 8-33"/>
+      <path stroke="#7b513f" stroke-width=".55" d="M-8-4c-5-8-8-17-8-24m10 22c-5-7-8-17-8-26m9 20c-5-9-7-17-7-27m9 22c-2-10-4-17-4-27
+        M7-2c4-4 8-11 8-18m-5 12c4-5 6-12 6-19m-6 11c2-5 4-10 3-16m-6 7c2-6 0-11-2-16"/>
+      <path stroke="#a16f55" stroke-width=".68" opacity=".59" d="M-3-6h.1M-7-11h.1M1-9h.1M-9-16h.1M-2-15h.1M5-16h.1
+        M-12-22h.1M-6-22h.1M1-23h.1M9-24h.1M-8-30h.1M-3-28h.1M4-31h.1M7-35h.1M-6-36h.1M-1-39h.1"/>
     </g>
     <g id="tulip">
       <path opacity=".72" d="M-2-5c-10-12-15-29-9-41 6 1 11 5 16 13 5-6 10-9 15-10 4 14-5 29-16 38Z"/>
@@ -286,132 +278,133 @@
   <!-- The phone engraving continues along both edges of the painting. -->
   <g transform="translate(0 424)" fill="none" stroke="#553e31" stroke-width="1"
     stroke-linecap="round" stroke-linejoin="round">
-    <g opacity=".46">
-      <path d="M35 228C42 177 55 144 88 112c30-29 48-58 94-66 37-7 70 15 102-4 25-15 54-17 82 2
-        M39 228c7-48 19-83 52-113 30-28 49-58 92-66 25-4 50 5 70 4
-        M386 228c-13-45-17-68-44-97-26-28-51-45-90-45-27 0-47 16-72 13-20-3-43-17-61-34
-        M390 228c-11-42-16-68-45-99-24-25-39-36-55-42"/>
-      <path stroke-width=".67" d="M65 140C54 119 50 108 51 92m38 19C83 98 83 89 88 83m39-5c7-15 22-23 39-24
-        m13-8c14-13 19-26 19-36m42 41c14-3 21-12 24-26m21 15c17 1 28 8 36 16m18 72c-6-13-7-26-4-36
-        m11 47c16-2 25-9 28-18M51 173c-1-19-9-32-20-43m337 48c12-12 23-15 39-18"/>
-      <path stroke-width=".55" d="M72 128C47 142 27 127 27 108c-1-14 10-22 24-15m13 54c-19 10-30 9-43 0
-        m110-75c-7-22 4-41 21-45 8-2 14 1 16 7m46 14c7-14 17-18 31-17
-        m39 11c-7-22 7-35 22-27 8 4 8 10 4 14m25 91c18 10 38 7 54-5 11-8 18-20 16-29"/>
+    <g opacity=".48">
+      <path d="M35 228C42 176 56 137 83 108c25-27 53-46 86-57 33-10 50-9 81-7
+        37 4 62-22 91-20 15 1 28 8 41 21
+        M38 228c8-49 21-87 48-117 25-27 53-48 85-57 32-9 51-8 67-7
+        M388 228c-6-40-15-71-44-101-20-21-42-34-67-42-26-8-44-1-63-6-16-4-23-20-38-24
+        m214 173c-6-37-16-72-44-99-15-16-31-26-46-34"/>
+      <path stroke-width=".68" d="M66 133c-13-12-23-25-25-43m46 17c-7-10-7-19-4-25m37-2c10-17 27-24 43-28
+        m12-2c8-10 14-23 12-34m47 29c17-5 26-19 35-29m22 22c17 1 28 8 32 21
+        m16 61c-9-12-12-27-8-37m25 60c13-2 23-9 28-18M50 165c1-14-5-29-16-38"/>
+      <path stroke-width=".52" opacity=".72" d="M64 137c-21 7-37-5-39-21-3-14 7-23 19-19
+        M97 98c6-15 4-29-1-41m16 25c14-7 22-21 14-32-6-7-17-7-20 1
+        M143 62c-4-16 4-31 15-37m48 20c8-9 15-19 29-19m70 1c1-11 14-17 23-12
+        m12 107c21 14 46 8 55-11M366 158c14 2 24-3 34-10"/>
     </g>
-    <g stroke="#4e4634" opacity=".63">
+    <g stroke="#514935" opacity=".60">
       <use href="#swept-leaf" transform="translate(57 154) rotate(-62) scale(.67)"/>
       <use href="#swept-leaf" transform="translate(77 125) rotate(41) scale(.69)"/>
-      <use href="#swept-leaf" transform="translate(107 96) rotate(-31) scale(.66)"/>
-      <use href="#swept-leaf" transform="translate(145 63) rotate(43) scale(.66)"/>
-      <use href="#swept-leaf" transform="translate(183 48) rotate(-29) scale(.45)"/>
-      <use href="#swept-leaf" transform="translate(231 52) rotate(67) scale(.43)"/>
-      <use href="#swept-leaf" transform="translate(268 46) rotate(18) scale(.48)"/>
-      <use href="#swept-leaf" transform="translate(314 35) rotate(66) scale(.59)"/>
-      <use href="#swept-leaf" transform="translate(298 95) rotate(-78) scale(.65)"/>
-      <use href="#swept-leaf" transform="translate(322 111) rotate(32) scale(.73)"/>
+      <use href="#swept-leaf" transform="translate(112 91) rotate(-43) scale(.53)"/>
+      <use href="#swept-leaf" transform="translate(146 59) rotate(44) scale(.74)"/>
+      <use href="#swept-leaf" transform="translate(179 50) rotate(-26) scale(.42)"/>
+      <use href="#swept-leaf" transform="translate(236 45) rotate(74) scale(.63)"/>
+      <use href="#swept-leaf" transform="translate(271 42) rotate(20) scale(.34)"/>
+      <use href="#swept-leaf" transform="translate(310 31) rotate(69) scale(.65)"/>
+      <use href="#swept-leaf" transform="translate(295 92) rotate(-68) scale(.55)"/>
+      <use href="#swept-leaf" transform="translate(323 109) rotate(26) scale(.67)"/>
       <use href="#swept-leaf" transform="translate(353 145) rotate(-42) scale(.61)"/>
       <use href="#swept-leaf" transform="translate(365 167) rotate(47) scale(.71)"/>
     </g>
-    <g opacity=".48">
+    <g opacity=".43">
       <use href="#leaf-fan" transform="translate(41 178) rotate(-34) scale(.66)"/>
-      <use href="#leaf-fan" transform="translate(126 78) rotate(-13) scale(.62)"/>
-      <use href="#leaf-fan" transform="translate(253 87) rotate(100) scale(.51)"/>
+      <use href="#leaf-fan" transform="translate(126 78) rotate(-13) scale(.52)"/>
       <use href="#leaf-fan" transform="translate(383 178) rotate(22) scale(.62)"/>
-      <use href="#seed-fan" transform="translate(63 132) rotate(-45) scale(.64)"/>
-      <use href="#seed-fan" transform="translate(171 50) rotate(26) scale(.57)"/>
-      <use href="#seed-fan" transform="translate(239 48) rotate(47) scale(.55)"/>
-      <use href="#seed-fan" transform="translate(318 114) rotate(-41) scale(.72)"/>
+      <use href="#seed-fan" transform="translate(61 140) rotate(-55) scale(.54)"/>
+      <use href="#seed-fan" transform="translate(171 51) rotate(17) scale(.64)"/>
+      <use href="#seed-fan" transform="translate(257 44) rotate(33) scale(.44)"/>
       <use href="#seed-fan" transform="translate(374 153) rotate(49) scale(.65)"/>
     </g>
-    <g stroke="#644937" stroke-width=".62" opacity=".52">
-      <path d="M37 211C52 166 72 141 96 123c13-10 20-23 16-38m-57 90c13-14 34-23 47-24 19-2 31 2 39-8 4-6 3-13-2-16
-        M104 81c12-24 37-38 69-43 22-4 39 6 57 5 29-2 45-25 70-25 13 0 22 7 22 15
-        M132 64c15-10 27-9 37-6 9 3 14 9 24 11 13 3 24-4 32-9m33-9c11-7 22-8 31-5 9 3 14 8 17 13
-        m-17 43c12-4 23-5 36 1 10 5 17 15 18 26m8 13c6 9 11 22 16 34 7 17 18 22 29 18M347 159c1 18 8 33 21 42"/>
-      <use href="#fern-etch" transform="translate(58 158) rotate(-37) scale(.76)"/>
-      <use href="#fern-etch" transform="translate(125 72) rotate(-59) scale(.61)"/>
-      <use href="#fern-etch" transform="translate(168 66) rotate(55) scale(.54)"/>
-      <use href="#fern-etch" transform="translate(238 53) rotate(-27) scale(.57)"/>
-      <use href="#fern-etch" transform="translate(313 73) rotate(68) scale(.58)"/>
-      <use href="#fern-etch" transform="translate(358 157) rotate(59) scale(.69)"/>
-      <use href="#engraved-pollen" transform="translate(46 79) rotate(13) scale(.83)"/>
-      <use href="#engraved-pollen" transform="translate(124 33) rotate(-18) scale(.69)"/>
-      <use href="#engraved-pollen" transform="translate(258 38) rotate(31) scale(.62)"/>
-      <use href="#engraved-pollen" transform="translate(369 78) rotate(-17) scale(.8)"/>
+    <g stroke="#6a4d3d" stroke-width=".55" opacity=".52">
+      <path d="M43 190c13-26 21-50 48-66 14-8 31-10 39-23 4-7 3-16-4-19m-66 81c13-11 27-15 39-15 14 0 20-7 19-13
+        M111 83c16-21 36-34 58-39 24-6 46 1 59-1 30-5 50-26 79-25 12 0 21 4 24 11
+        M140 63c13-6 23-7 30-3 9 4 17 10 28 7 5-1 9-4 12-9
+        M287 86c12-2 22 2 29 10 7 8 11 18 11 28m27 21c8 9 12 22 18 30s15 12 23 10"/>
+      <path stroke-width=".47" opacity=".78" d="M147 53c8-8 17-12 25-13m-18 14c10-7 19-9 28-9M246 44c8-4 13-8 18-13
+        m-10 10c9-5 16-12 26-14M354 147c10 9 15 21 19 27m-16-22c7 7 11 15 15 23"/>
+      <use href="#fern-etch" transform="translate(54 166) rotate(-30) scale(.73)"/>
+      <use href="#fern-etch" transform="translate(116 88) rotate(-51) scale(.52)"/>
+      <use href="#fern-etch" transform="translate(153 63) rotate(61) scale(.56)"/>
+      <use href="#fern-etch" transform="translate(241 50) rotate(-11) scale(.53)"/>
+      <use href="#fern-etch" transform="translate(349 147) rotate(49) scale(.72)"/>
+      <use href="#engraved-pollen" transform="translate(47 68) rotate(16) scale(.67)"/>
+      <use href="#engraved-pollen" transform="translate(133 39) rotate(-15) scale(.5)"/>
+      <use href="#engraved-pollen" transform="translate(301 29) rotate(21) scale(.54)"/>
     </g>
-    <use href="#engraved-lily" transform="translate(84 83) rotate(-10) scale(.94 .84)" opacity=".93"/>
-    <use href="#engraved-tulip" transform="translate(43 128) rotate(-19) scale(.46 .45)" opacity=".82"/>
-    <use href="#bud" transform="translate(119 65) rotate(-31) scale(.5)" opacity=".62"/>
-    <use href="#engraved-lily" transform="translate(207 47) rotate(26) scale(.37 .31)" opacity=".80"/>
-    <use href="#bud" transform="translate(263 29) rotate(32) scale(.43)" opacity=".64"/>
-    <use href="#engraved-tulip" transform="translate(334 94) rotate(13) scale(.95 .90)" opacity=".94"/>
-    <use href="#engraved-lily" transform="translate(373 124) rotate(33) scale(.45 .39)" opacity=".83"/>
+    <use href="#engraved-lily" transform="translate(83 82) rotate(-13) scale(.94 .86)"/>
+    <use href="#engraved-tulip" transform="translate(45 129) rotate(-24) scale(.39 .44)" stroke-opacity=".66"/>
+    <use href="#bud" transform="translate(119 77) rotate(-34) scale(.51)" opacity=".57"/>
+    <use href="#engraved-lily" transform="translate(216 45) rotate(32) scale(.33 .28)" stroke-opacity=".72"/>
+    <use href="#bud" transform="translate(267 26) rotate(37) scale(.42)" opacity=".61"/>
+    <use href="#drafting-compass" transform="translate(311 104) rotate(24) scale(.31)" stroke="#69503c" opacity=".56"/>
+    <use href="#engraved-tulip" transform="translate(331 91) rotate(11) scale(.94 .95)"/>
+    <use href="#engraved-lily" transform="translate(383 125) rotate(21) scale(.35 .32)" stroke-opacity=".68"/>
     <path stroke="#795342" stroke-width=".95" opacity=".4" d="M13 135h.1m4-9h.1m14-6h.1m80-77h.1m9 3h.1m15 3h.1
       m48-24h.1m7-4h.1m33-5h.1m6 1h.1m39 6h.1m13-3h.1m33 6h.1m9 4h.1m54 59h.1m16 4h.1m10 10h.1"/>
   </g>
   <g transform="translate(0 652)" fill="none" stroke="#553e31" stroke-width="1"
     stroke-linecap="round" stroke-linejoin="round">
-    <g opacity=".51">
-      <path d="M35 0c7 29 16 62 42 86 35 33 74 40 104 68 28 26 57 43 99 32 27-8 45-33 63-54
-        M39 0c9 34 15 62 41 84 31 28 70 39 103 69 25 24 56 43 98 30
-        M386 0c-10 31-19 59-48 78-23 16-55 22-79 46-31 30-47 73-93 78-41 5-70-18-84-47
-        M390 0c-8 31-19 62-49 81-23 15-56 23-80 46-20 20-35 47-55 62"/>
-      <path stroke-width=".68" d="M62 65c-14 2-27-2-39-11m86 55c-16 6-25 17-27 33m54-18c20-7 31-18 34-30
-        m9 58c18 1 26 12 33 28m33 10c17 15 34 22 55 18m-45-76c-7-13-7-26 1-39m40 8c13 8 25 13 36 12
-        m-11 45c17 4 36-3 47-15"/>
-      <path stroke-width=".55" d="M41 82c-15 14-23 41-10 59 9 13 26 14 30 6m29 35c-20-12-36-17-55-12
-        m98 23c-7 12-16 20-35 24m213-51c7 23 25 32 43 27 14-3 23-16 19-24m-21-81c13 9 35 10 45-3"/>
+    <g opacity=".52">
+      <path d="M386 0c-11 43-24 71-57 96-24 18-43 32-67 56-24 23-57 44-95 47-40 3-62-14-77-44
+        M389 0c-11 44-25 73-58 98-24 18-45 35-66 56-16 16-38 32-63 41
+        M35 0c7 32 15 63 40 90 27 29 71 30 101 55 18 15 28 24 49 27
+        M38 0c7 31 16 63 39 88 12 14 32 22 49 26"/>
+      <path stroke-width=".68" d="M63 75c-15 1-28-5-38-17m61 45c-12 10-15 25-9 41m39-25c17-3 31-15 35-27
+        m12 45c8 10 7 22 0 31m39 26c19 6 38 4 55-6m-3-29c-5-14-5-29 4-42m38 4c15 8 23 12 30 12
+        M331 96c14 7 31 7 48-4m-89 36c8 20 27 33 55 34"/>
+      <path stroke-width=".52" opacity=".78" d="M43 86c-11 14-14 31-8 44 6 12 16 15 25 9m39 40c-14-9-26-10-39-7
+        m67 15c-1 9-7 15-17 19m80-10c11 12 24 15 37 13m40-51c10 12 26 12 31 2
+        m21-51c15 5 27 6 37-2"/>
     </g>
-    <g stroke="#4e4634" opacity=".66">
+    <g stroke="#514935" opacity=".62">
       <use href="#swept-leaf" transform="translate(57 61) rotate(-56) scale(.55)"/>
-      <use href="#swept-leaf" transform="translate(76 87) rotate(48) scale(.66)"/>
-      <use href="#swept-leaf" transform="translate(104 107) rotate(-49) scale(.76)"/>
-      <use href="#swept-leaf" transform="translate(135 123) rotate(25) scale(.69)"/>
-      <use href="#swept-leaf" transform="translate(164 142) rotate(-78) scale(.64)"/>
-      <use href="#swept-leaf" transform="translate(193 165) rotate(53) scale(.65)"/>
-      <use href="#swept-leaf" transform="translate(225 186) rotate(-64) scale(.75)"/>
-      <use href="#swept-leaf" transform="translate(271 188) rotate(94) scale(.66)"/>
-      <use href="#swept-leaf" transform="translate(311 167) rotate(73) scale(.77)"/>
-      <use href="#swept-leaf" transform="translate(269 116) rotate(-24) scale(.67)"/>
-      <use href="#swept-leaf" transform="translate(308 95) rotate(42) scale(.62)"/>
-      <use href="#swept-leaf" transform="translate(349 72) rotate(52) scale(.56)"/>
+      <use href="#swept-leaf" transform="translate(76 87) rotate(51) scale(.60)"/>
+      <use href="#swept-leaf" transform="translate(102 108) rotate(-46) scale(.75)"/>
+      <use href="#swept-leaf" transform="translate(132 119) rotate(29) scale(.61)"/>
+      <use href="#swept-leaf" transform="translate(166 138) rotate(-67) scale(.54)"/>
+      <use href="#swept-leaf" transform="translate(184 153) rotate(53) scale(.56)"/>
+      <use href="#swept-leaf" transform="translate(225 185) rotate(-63) scale(.67)"/>
+      <use href="#swept-leaf" transform="translate(264 151) rotate(112) scale(.65)"/>
+      <use href="#swept-leaf" transform="translate(172 199) rotate(-85) scale(.47)"/>
+      <use href="#swept-leaf" transform="translate(303 120) rotate(53) scale(.63)"/>
+      <use href="#swept-leaf" transform="translate(339 88) rotate(-22) scale(.65)"/>
+      <use href="#swept-leaf" transform="translate(363 62) rotate(47) scale(.62)"/>
     </g>
-    <g opacity=".51">
+    <g opacity=".46">
       <use href="#leaf-fan" transform="translate(65 133) rotate(-47) scale(.72)"/>
-      <use href="#leaf-fan" transform="translate(126 183) rotate(-57) scale(.66)"/>
-      <use href="#leaf-fan" transform="translate(205 193) rotate(-62) scale(.60)"/>
-      <use href="#leaf-fan" transform="translate(294 183) rotate(43) scale(.68)"/>
-      <use href="#leaf-fan" transform="translate(350 169) rotate(80) scale(.65)"/>
+      <use href="#leaf-fan" transform="translate(121 180) rotate(-68) scale(.58)"/>
+      <use href="#leaf-fan" transform="translate(205 193) rotate(-62) scale(.51)"/>
+      <use href="#leaf-fan" transform="translate(290 153) rotate(102) scale(.58)"/>
       <use href="#seed-fan" transform="translate(52 111) rotate(-40) scale(.58)"/>
-      <use href="#seed-fan" transform="translate(135 154) rotate(-15) scale(.58)"/>
-      <use href="#seed-fan" transform="translate(226 164) rotate(19) scale(.48)"/>
-      <use href="#seed-fan" transform="translate(278 155) rotate(-11) scale(.61)"/>
-      <use href="#seed-fan" transform="translate(375 158) rotate(28) scale(.64)"/>
+      <use href="#seed-fan" transform="translate(146 130) rotate(20) scale(.52)"/>
+      <use href="#seed-fan" transform="translate(258 156) rotate(-12) scale(.61)"/>
+      <use href="#seed-fan" transform="translate(369 139) rotate(25) scale(.63)"/>
     </g>
-    <g stroke="#644937" stroke-width=".62" opacity=".52">
-      <path d="M52 62c-16 11-24 28-19 43 4 13 17 21 28 18m19 31c18 26 44 33 70 27 18-4 27-17 22-29
-        M110 122c-6-13 3-23 16-23 14 0 27 12 32 27 8 27 29 47 59 51 17 2 38-4 51-13
-        m-103 31c30 15 59 8 82-2 18-7 28-21 28-34-1-11-7-17-15-18
-        m41-19c19-37 55-54 87-62m-66 74c9-3 18-1 26 5 16 12 14 32 34 43 9 5 21 4 28-4"/>
-      <use href="#fern-etch" transform="translate(53 144) rotate(-30) scale(.66)"/>
-      <use href="#fern-etch" transform="translate(111 155) rotate(28) scale(.56)"/>
-      <use href="#fern-etch" transform="translate(174 173) rotate(-42) scale(.57)"/>
-      <use href="#fern-etch" transform="translate(239 194) rotate(-4) scale(.59)"/>
-      <use href="#fern-etch" transform="translate(284 176) rotate(44) scale(.62)"/>
-      <use href="#fern-etch" transform="translate(359 172) rotate(72) scale(.55)"/>
-      <use href="#engraved-pollen" transform="translate(44 134) rotate(-27) scale(.67)"/>
-      <use href="#engraved-pollen" transform="translate(141 128) rotate(35) scale(.63)"/>
-      <use href="#engraved-pollen" transform="translate(249 170) rotate(-6) scale(.65)"/>
-      <use href="#engraved-pollen" transform="translate(373 101) rotate(12) scale(.77)"/>
-      <path d="M344 123c-4 6-10 10-19 14m20-12c-4 7-10 12-20 14"/>
+    <g stroke="#6a4d3d" stroke-width=".57" opacity=".52">
+      <path d="M55 68C39 84 40 101 48 115c6 9 16 12 25 7M90 156c11 18 27 23 40 20 8-2 13-8 13-15
+        M113 120c8-9 24-10 41 5 14 12 16 27 20 40 5 16 20 24 39 19
+        M159 202c26 8 58 1 77-13 10-8 13-19 8-27m22-18c4-12 14-22 28-27 10-3 18 0 21 6
+        m6-18c16-17 36-28 51-29m-26 81c15 3 20 21 39 25 10 2 20-5 20-12"/>
+      <path stroke-width=".47" opacity=".78" d="M111 176c11 9 20 13 30 13m-20-10c8 5 14 8 19 9
+        m38 11c15-3 27-10 35-17m-28 17c10-4 19-8 24-12m111-85c8-7 15-12 23-16m-18 14c8-6 14-10 21-12"/>
+      <use href="#fern-etch" transform="translate(49 150) rotate(-48) scale(.63)"/>
+      <use href="#fern-etch" transform="translate(129 163) rotate(24) scale(.63)"/>
+      <use href="#fern-etch" transform="translate(169 193) rotate(-48) scale(.55)"/>
+      <use href="#fern-etch" transform="translate(238 185) rotate(-12) scale(.62)"/>
+      <use href="#fern-etch" transform="translate(285 143) rotate(48) scale(.52)"/>
+      <use href="#fern-etch" transform="translate(350 156) rotate(84) scale(.51)"/>
+      <use href="#engraved-pollen" transform="translate(53 126) rotate(-27) scale(.58)"/>
+      <use href="#engraved-pollen" transform="translate(147 190) rotate(24) scale(.52)"/>
+      <use href="#engraved-pollen" transform="translate(274 157) rotate(-16) scale(.54)"/>
+      <use href="#engraved-pollen" transform="translate(378 100) rotate(12) scale(.63)"/>
     </g>
-    <use href="#engraved-tulip" transform="translate(85 141) rotate(-15) scale(.97 .91)" opacity=".93"/>
-    <use href="#bud" transform="translate(167 101) rotate(24) scale(.43)" opacity=".59"/>
-    <use href="#engraved-tulip" transform="translate(156 166) rotate(-9) scale(.47 .52)" opacity=".82"/>
-    <use href="#engraved-lily" transform="translate(211 181) rotate(12) scale(.43 .37)" opacity=".83"/>
-    <use href="#engraved-lily" transform="translate(324 136) rotate(17) scale(.94 .87)" opacity=".94"/>
-    <use href="#engraved-tulip" transform="translate(375 174) rotate(22) scale(.46 .50)" opacity=".83"/>
-    <use href="#drafting-compass" transform="translate(118 169) rotate(-11) scale(.41)" stroke="#694c3b" opacity=".63"/>
+    <use href="#engraved-tulip" transform="translate(86 151) rotate(-18) scale(.97 .83)"/>
+    <use href="#bud" transform="translate(151 98) rotate(29) scale(.40)" opacity=".56"/>
+    <use href="#engraved-tulip" transform="translate(153 172) rotate(-6) scale(.39 .47)" stroke-opacity=".65"/>
+    <use href="#engraved-lily" transform="translate(219 176) rotate(7) scale(.37 .34)" stroke-opacity=".71"/>
+    <use href="#engraved-lily" transform="translate(317 132) rotate(22) scale(.97 .87)"/>
+    <use href="#engraved-tulip" transform="translate(358 169) rotate(30) scale(.42 .48)" stroke-opacity=".70"/>
+    <use href="#drafting-compass" transform="translate(112 176) rotate(-14) scale(.40)" stroke="#725440" opacity=".59"/>
     <path stroke="#795342" stroke-width="1" opacity=".42" d="M19 105h.1m4 10h.1m13 5h.1m24-13h.1m13 3h.1
       m40 51h.1m7 3h.1m34 33h.1m18 8h.1m11-2h.1m58-19h.1m16 15h.1m45-44h.1m7-24h.1m13-38h.1m38-7h.1m28 54h.1"/>
   </g>
