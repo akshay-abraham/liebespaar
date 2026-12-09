@@ -19,3 +19,12 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Attribution
+
+Several animation functions were transcribed from code shown in
+@alpersahintech's Instagram video (https://www.instagram.com/alpersahintech/).
+The remaining implementation was rebuilt from scratch.
+
+The MIT license above applies to the original contributions in this repository.
+Rights to the transcribed functions remain with their respective author.
