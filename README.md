@@ -1,0 +1,7 @@
+# Liebespaar
+
+Gustav Klimt’s *The Kiss*, animated in gold.
+
+<p align="center"><img src="preview.webp" width="390" alt="The Kiss surrounded by fine lily and tulip engravings"></p>
+
+[View the artwork](https://akshay-abraham.github.io/liebespaar/) · [MIT](LICENSE) · [Font license](fonts/OFL-Bricolage-Grotesque.txt)
