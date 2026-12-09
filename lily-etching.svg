@@ -1,17 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="470" viewBox="0 0 560 470">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="212" viewBox="0 0 420 212">
+  <view id="above" viewBox="0 0 420 212"/>
+  <view id="below" viewBox="0 212 420 212"/>
   <defs>
     <pattern id="petal-grain" width="4.7" height="4.7" patternUnits="userSpaceOnUse" patternTransform="rotate(-23)">
       <path fill="none" stroke="#705044" stroke-width=".47" opacity=".57" d="M.8 0v4.7m2.15-3.9v2.1"/>
       <path fill="none" stroke="#543d32" stroke-width=".4" opacity=".52" d="M0 2.3h4.7"/>
-    </pattern>
-    <pattern id="paper-grain" width="113" height="89" patternUnits="userSpaceOnUse">
-      <path fill="none" stroke="#725442" stroke-width=".49" stroke-linecap="round"
-        d="M1 27h.1m7 19h.1m-4 17h.1m9 16h.1m10 6h.1m-4-11h.1m25 4h.1m-7-18h.1m-16-5h.1
-        m9-10h.1m-12-5h.1m2-23h.1m13 3h.1m4-9h.1m21-9h.1m5 18h.1m-14 9h.1m-3 16h.1
-        m17 12h.1m12-5h.1m2-17h.1m22-8h.1m-7-19h.1m20 18h.1m-4 16h.1m-17 5h.1m3 21h.1
-        m11 4h.1m5 12h.1m-29-1h.1m-3-11h.1m-20 9h.1"/>
-      <path fill="none" stroke="#624839" stroke-width=".4" opacity=".72"
-        d="m10 11 1.7-.6m16 54 1.9-.5m22-12 1.3-.8m2 25 1.3-.6m18-73 1.7-.4m21 25 2-.7m3 28 1.2-.4m-23-1 1.3-.6"/>
     </pattern>
     <path id="inner-shape" d="M0 3C-7-6-15-19-15-32c0-9 4-16 11-22 4-4 8-7 9-14
       4 5 4 11 3 17-1 4 2 8 3 13 4 15-2 29-11 41Z"/>
@@ -89,36 +82,31 @@
       <path opacity=".58" stroke-width=".52" d="m1-10-3-6m4 1 3-7m-3-.5L1-28"/>
     </g>
     <g id="tulip">
-      <path d="M0 0c-17-3-23-23-23-38 10 1 19 11 25 19
-        M0 0c14-2 25-18 25-35-9 1-19 9-24 16
-        M0 0c-11-6-16-25-9-42 8 5 16 18 15 31
-        M0 0c5-11 7-29 14-39 5 10 3 25-5 34M0 0c-7 27-12 51-6 78
-        M-5 54c-8-16-23-28-25-44 18 8 26 22 25 44m-2 16c7-22 22-26 27-45-1 25-15 39-27 45"/>
-      <path opacity=".56" stroke-width=".65" d="M-18-32c1 11 5 20 13 27m25-25c-3 8-10 19-15 24
-        m-13-28c-1 10 4 20 7 26m-23 24c4 10 12 20 16 27m23-10c-6 12-13 17-19 28"/>
+      <path opacity=".72" d="M-2-5c-10-12-15-29-9-41 6 1 11 5 16 13 5-6 10-9 15-10 4 14-5 29-16 38Z"/>
+      <path fill="url(#petal-grain)" d="M0 1C-14-1-27-18-25-39c11-1 22 8 25 21 6-12 15-19 26-20C24-18 14-2 0 1Z"/>
+      <path fill="url(#petal-grain)" d="M0 1C-9-4-17-17-14-30c1-7 4-13 7-16 9 4 15 11 18 21 3 13-1 22-11 26Z"/>
+      <path opacity=".87" stroke="#684537" stroke-width=".82" d="M0 0c-4-11-5-24-7-42M-5-2c-10-7-16-22-17-34M4-1c10-7 16-20 19-34
+        M2-2c4-10 4-20 1-31M4-8c6-8 8-19 8-24"/>
+      <path opacity=".61" stroke-width=".52" d="M-17-6c-3-5-6-11-8-17m13 16c-7-9-10-18-11-25
+        m11-3c1 8 4 15 6 22m-9-15c2 8 5 16 9 21m-4-30c2 7 6 12 8 19m-4-20c2 4 4 7 5 12
+        m9 17c6-9 10-17 11-26m-9 28c7-6 13-17 15-25m-18 18c3-5 7-10 8-16"/>
+      <path stroke="#765046" opacity=".55" stroke-width=".93" d="M-19-27h.1m3 5h.1m4 5h.1m5 6h.1m-4-18h.1m3 4h.1m5-9h.1
+        m2 6h.1m4 10h.1m4-4h.1m6-10h.1m3 4h.1m-3 12h.1m-4 3h.1m-7 7h.1"/>
+      <g stroke="#4d4632">
+        <path d="M-1 1c-6 26-11 53-5 85m7-85C-2 34-7 60-4 87"/>
+        <path fill="url(#petal-grain)" d="M-6 57C-18 47-29 32-35 15c19 6 29 21 29 42Zm0 20c2-24 17-28 27-52 1 23-12 45-27 52Z"/>
+        <path opacity=".62" stroke-width=".58" d="M-32 20c14 10 20 23 25 36m-24-30 12 5m-7 6 12 7m-7 3 9 4
+          m29-18C10 47 0 62-5 76m11-22 10-7m-11 12 7-4m-13 9 10-6m-13 11 9-5"/>
+      </g>
     </g>
-  </defs>
-  <rect width="560" height="470" fill="url(#paper-grain)" opacity=".24"/>
-  <g fill="none" stroke="#50392e" stroke-width=".67" stroke-linecap="round" opacity=".36">
-    <path d="M29 306c39-9 49-37 54-78 3-21 13-43 29-57m-29 57c12-10 27-14 38-12
-      M255 31c-15 37-9 53 17 79 20 20 34 49 25 83m-39-104c-5 20-15 34-32 42
-      M356 459c-18-34-20-68-3-97 10-18 27-30 28-59m-30 66c8-12 16-12 26-11
-      M535 253c-32-15-61-10-81 15-13 16-18 41-37 48m42-54c17-9 30-4 40 5"/>
-    <use href="#leaf" transform="translate(77 252) rotate(37) scale(.55)"/>
-    <use href="#leaf" transform="translate(72 272) rotate(-62) scale(.49)"/>
-    <use href="#leaf" transform="translate(254 83) rotate(-41) scale(.58)"/>
-    <use href="#leaf" transform="translate(277 112) rotate(28) scale(.58)"/>
-    <use href="#leaf" transform="translate(298 173) rotate(41) scale(.57)"/>
-    <use href="#leaf" transform="translate(345 407) rotate(-31) scale(.69)"/>
-    <use href="#leaf" transform="translate(344 423) rotate(63) scale(.52)"/>
-    <use href="#leaf" transform="translate(453 269) rotate(45) scale(.48)"/>
-    <use href="#bud" transform="translate(112 171) rotate(28) scale(.58)"/>
-    <use href="#bud" transform="translate(226 131) rotate(-105) scale(.49)"/>
-    <use href="#bud" transform="translate(381 303) rotate(20) scale(.46)"/>
-    <use href="#bud" transform="translate(498 267) rotate(112) scale(.48)"/>
-  </g>
-  <g fill="none" stroke="#553e31" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".58">
-    <g transform="translate(141 338)">
+    <g id="tulip-spray">
+      <use href="#tulip" transform="translate(-20 26) rotate(-21) scale(.66 .77)" opacity=".71"/>
+      <use href="#bud" transform="translate(36 32) rotate(26) scale(.73)" opacity=".78"/>
+      <path stroke="#4d4632" d="M35 34c-13 20-22 33-26 68m28-67c-13 20-22 36-27 68"/>
+      <use href="#leaf" transform="translate(9 99) rotate(49) scale(.7)" opacity=".75"/>
+      <use href="#tulip" transform="rotate(7)"/>
+    </g>
+    <g id="lily-spray">
       <path d="M18 119C24 74 11 34 0 1m18 118C39 87 46 50 56 31m-38 88C7 85-17 69-38 58
         m54 60C10 77 6 44-7 0m24 117c17-43 18-90 28-116"/>
       <use href="#leaf" transform="translate(15 81) rotate(-57) scale(.75)"/>
@@ -130,21 +118,54 @@
       <use href="#lily" transform="translate(58 31) rotate(31) scale(.53 .41)"/>
       <use href="#lily" transform="translate(-38 58) rotate(-31) scale(.39 .32)" opacity=".7"/>
     </g>
-    <g transform="translate(423 107)">
-      <path d="M-17 99C-12 57 5 27 0 0m-17 99c-6-42-22-70-43-91m43 91c9-41 25-54 50-57"/>
-      <use href="#leaf" transform="translate(-16 88) rotate(-67) scale(.84)"/>
-      <use href="#leaf" transform="translate(-8 62) rotate(68) scale(.72)"/>
-      <use href="#leaf" transform="translate(-39 34) rotate(-47) scale(.65)"/>
-      <use href="#bud" transform="translate(33 42) rotate(51) scale(.67)"/>
-      <use href="#lily" transform="rotate(18) scale(.83 .72)"/>
-      <use href="#lily" transform="translate(-60 8) rotate(-18) scale(.5 .44)"/>
+    <g id="drafting-compass">
+      <path fill="url(#petal-grain)" d="M35 17c-3-4-4-11-1-15 3-4 8-1 10 4 1 3 0 7-1 11 5 2 7 7 6 13-1 7-5 10-10 10s-9-5-10-12c-1-6 1-9 6-11Z"/>
+      <path d="M32 8h12M32 11h12m-11 3h10m-8 5c-2 1-3 4-3 7"/>
+      <circle cx="40" cy="28" r="3.4"/>
+      <path d="M39 27l2 2m0-2-2 2"/>
+      <path fill="url(#petal-grain)" d="M38 40c1 14 4 28 5 38 1 9 1 18 2 27h3c3-9 4-20 4-28-1-11-4-24-6-40
+        M35 36c-4 14-7 28-13 42l5 2c6-13 9-27 12-40"/>
+      <path d="M45 105c0 2 0 4 1 5 1-1 2-3 2-5m-6-62c2 12 4 27 5 41m-13-40c-2 10-5 18-7 24"/>
+      <path fill="url(#petal-grain)" d="M13 34q-.4-1.6 1.3-1.9l5-.9q1.8-.3 2.1 1.5l8.7 65-8.5 1.4Z"/>
+      <path d="m17 33 8.8 65m-4.2 1.1 6.6 9.2 1.9-10.6m-3.6 8.3 2.1-.4"/>
+      <path fill="#33251c" d="M8 77c5-2 10-3 19-4 3 0 4 3 1 4l-15 3m-5 2c6 1 16-.5 22-1 3 0 3 3-.5 4.2-8 1.5-15 2-21.5-.2"/>
+      <path d="M8 77c-2 1-3 3-2 5m2-3-4 .5m4 2-4 .5m4 2-4 .6"/>
+      <ellipse cx="2.7" cy="82" rx="2.3" ry="5"/>
+      <path opacity=".66" stroke-width=".64" d="M1.6 78.2v7.6m1.5-7.6v7.4m9-7.8 13-2.6m-11 9 13-1.6m18-5 1.5 14m-9-53 2.4.4"/>
     </g>
-    <use href="#tulip" transform="translate(443 368) rotate(17) scale(.77)" opacity=".8"/>
-    <use href="#tulip" transform="translate(408 390) rotate(-14) scale(.49)" opacity=".68"/>
-    <use href="#tulip" transform="translate(119 108) rotate(-17) scale(.65)" opacity=".67"/>
-    <use href="#tulip" transform="translate(151 135) rotate(13) scale(.45)" opacity=".55"/>
+  </defs>
+  <g fill="none" stroke="#553e31" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g stroke="#50392e" stroke-width=".67" opacity=".37">
+        <path d="M34 176c25-29 26-54 15-86 22 14 33 40 30 70m11-9c22-20 31-41 38-72
+          m184 91c31-15 53-42 59-82m-14 69c22-7 35-22 43-44"/>
+        <use href="#leaf" transform="translate(43 159) rotate(-45) scale(.53)"/>
+        <use href="#leaf" transform="translate(107 134) rotate(28) scale(.48)"/>
+        <use href="#leaf" transform="translate(374 139) rotate(62) scale(.54)"/>
+        <use href="#bud" transform="translate(128 78) rotate(23) scale(.43)"/>
+        <use href="#bud" transform="translate(400 113) rotate(45) scale(.36)"/>
+      </g>
+      <use href="#lily-spray" transform="translate(73 70) scale(.89)" opacity=".58"/>
+      <use href="#tulip-spray" transform="translate(339 67) rotate(7) scale(.83)" opacity=".59"/>
+      <path stroke="#694936" stroke-width="1" opacity=".29" d="M36 43h.1m23-13h.1m32 13h.1m38 33h.1m10 8h.1
+        m165-51h.1m11 7h.1m48-4h.1m20 34h.1m11 14h.1"/>
+    </g>
+    <g transform="translate(0 212)">
+      <g stroke="#50392e" stroke-width=".67" opacity=".39">
+        <path d="M49 184c27-11 44-31 52-60 8-28 2-50 31-72m-34 88c13-5 23-13 29-26
+          m164 76c5-25 12-47 11-71-1-20-13-39-7-62m32 122c23-16 37-40 47-74"/>
+        <use href="#leaf" transform="translate(76 168) rotate(-52) scale(.52)"/>
+        <use href="#leaf" transform="translate(96 146) rotate(44) scale(.56)"/>
+        <use href="#bud" transform="translate(132 52) rotate(41) scale(.38)"/>
+        <use href="#leaf" transform="translate(300 143) rotate(-65) scale(.54)"/>
+        <use href="#leaf" transform="translate(350 153) rotate(39) scale(.56)"/>
+        <use href="#bud" transform="translate(295 57) rotate(-14) scale(.42)"/>
+      </g>
+      <use href="#tulip-spray" transform="translate(75 82) rotate(-9) scale(.88)" opacity=".63"/>
+      <use href="#lily-spray" transform="translate(335 77) rotate(1) scale(.87)" opacity=".56"/>
+      <use href="#drafting-compass" transform="translate(117 129) rotate(14) scale(.47)" stroke="#694c3b" opacity=".61"/>
+      <path stroke="#694936" stroke-width="1" opacity=".29" d="M28 43h.1m8 7h.1m57-25h.1m12 19h.1m16 50h.1
+        m200-61h.1m11-5h.1m51 53h.1m10 16h.1"/>
+    </g>
   </g>
-  <path fill="none" stroke="#694936" stroke-width="1.1" stroke-linecap="round" opacity=".29"
-    d="M103 302h.1m28-12h.1m-21 32h.1m42 16h.1m23-29h.1m11 7h.1m21 22h.1m22 25h.1m-32 47h.1
-      M360 73h.1m6 9h.1m21-21h.1m8 14h.1m26-27h.1m9 16h.1m25 9h.1m30 27h.1m-34 49h.1"/>
 </svg>

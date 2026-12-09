@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="89" viewBox="0 0 113 89">
+  <g fill="none" stroke-linecap="round" opacity=".24">
+    <path stroke="#725442" stroke-width=".49"
+      d="M1 27h.1m7 19h.1m-4 17h.1m9 16h.1m10 6h.1m-4-11h.1m25 4h.1m-7-18h.1m-16-5h.1
+        m9-10h.1m-12-5h.1m2-23h.1m13 3h.1m4-9h.1m21-9h.1m5 18h.1m-14 9h.1m-3 16h.1
+        m17 12h.1m12-5h.1m2-17h.1m22-8h.1m-7-19h.1m20 18h.1m-4 16h.1m-17 5h.1m3 21h.1
+        m11 4h.1m5 12h.1m-29-1h.1m-3-11h.1m-20 9h.1"/>
+    <path stroke="#624839" stroke-width=".4" opacity=".72"
+      d="m10 11 1.7-.6m16 54 1.9-.5m22-12 1.3-.8m2 25 1.3-.6m18-73 1.7-.4m21 25 2-.7m3 28 1.2-.4m-23-1 1.3-.6"/>
+  </g>
+</svg>
