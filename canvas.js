@@ -376,30 +376,28 @@ function render(time) {
 }
 
 function frame(now) {
-  if (reducedMotion.matches) return;
   start ??= now;
-  render((now - start) / 1000);
-  animationFrame = requestAnimationFrame(frame);
+  const time = (now - start) / 1000;
+  const continuous = !reducedMotion.matches;
+  render(continuous ? time : Math.min(time, 23));
+  if (continuous || time < 23) animationFrame = requestAnimationFrame(frame);
 }
 
 function replay() {
   start = undefined;
-  if (reducedMotion.matches) render(23);
-}
-
-canvas.addEventListener('click', replay);
-canvas.addEventListener('keydown', event => {
-  if (event.key === 'Enter' || event.key === ' ') {
-    event.preventDefault();
-    replay();
-  }
-});
-reducedMotion.addEventListener('change', () => {
   if (reducedMotion.matches) {
     cancelAnimationFrame(animationFrame);
+    animationFrame = requestAnimationFrame(frame);
+  }
+}
+
+document.getElementById('replay').addEventListener('click', replay);
+reducedMotion.addEventListener('change', () => {
+  cancelAnimationFrame(animationFrame);
+  if (reducedMotion.matches) {
     render(23);
   } else {
-    replay();
+    start = undefined;
     animationFrame = requestAnimationFrame(frame);
   }
 });
